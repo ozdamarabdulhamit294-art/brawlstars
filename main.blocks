@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="~00ZfEJjCP~sE!dPb?4n">mySprite</variable><variable type="KIND_SpriteKind" id=")in2tiz[4x/.E0d;w$S:">Player</variable><variable type="KIND_SpriteKind" id="#*aI??NfG#B-dIw}AFVp">Projectile</variable><variable type="KIND_SpriteKind" id="_01l~|;O@Av6tpGdIf{l">Food</variable><variable type="KIND_SpriteKind" id="IKv~~?xm}XY}4l}FacEX">Enemy</variable></variables><block type="pxt-on-start" id="m/U93YSULXD+?6migCdk" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="~xD2X#zdlW$Q=6ku?[*g"><field name="VAR" id="~00ZfEJjCP~sE!dPb?4n">mySprite</field><value name="VALUE"><shadow type="math_number" id="-Vs7=4Mzv8OVQt2b4ZqS"><field name="NUM">0</field></shadow><block type="spritescreate" id="s)fqDbhwhahsha2E;,K^"><value name="img"><shadow type="screen_image_picker" id="a|yW4J,UI~;Gk|6C@(T?"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="2d!gryV:AUl3qOO:$uTh"><field name="MEMBER">Player</field></shadow></value></block></value></block></statement></block></xml>
